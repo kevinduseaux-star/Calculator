@@ -1,1 +1,23 @@
+Calculator CLI
+==============
 
+This repository contains a simple command-line calculator built with Python.
+
+## Setup
+
+The script relies only on the standard library. Ensure you have Python 3.8+ available.
+
+```bash
+python calculator.py --help
+```
+
+## Usage
+
+Examples:
+
+```bash
+python calculator.py add 1 2 3
+python calculator.py multiply 0.5 4
+python calculator.py divide 10 4 --precision 2
+python calculator.py power 2 10
+```
